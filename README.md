@@ -12,6 +12,7 @@ Let's get experimenting!
 
 Here's how everything is organized:
 
+```bash
 ai_playground/
 ├── backend/
 │   ├── app/
@@ -27,7 +28,7 @@ ai_playground/
 │   ├── app.py (Streamlit application)
 │   └── requirements.txt
 └── README.md
-
+ ```
 
 ---
 
